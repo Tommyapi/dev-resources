@@ -494,6 +494,14 @@ export const resources: Resource[] = [
         keywords: ['b2b influencer marketing', 'influencer discovery', 'influencer analytics', 'creator intelligence'],
     },
     {
+        name: 'TommyAPI',
+        description:
+            'Estimate model costs in CNY from input, output and cached token counts. Call multiple models through one paid gateway using the OpenAI SDK.',
+        categories: ['AI', 'Programming', 'Tooling'],
+        url: 'https://tommyapi.com/',
+        keywords: ['llm gateway', 'openai sdk', 'token pricing', 'workbuddy', 'opencode'],
+    },
+    {
         name: 'Tool Kumar',
         description:
             'Free JSON viewer, formatter, validator, repair and comparison tools. Tree and table views, local processing and no account required.',
